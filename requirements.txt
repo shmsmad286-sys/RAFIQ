@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+python-dotenv
+pyjwt
+pwdlib[argon2]
+pydantic[email]
+google-genai
+python-multipart
