@@ -7,3 +7,4 @@ pyjwt
 pwdlib[argon2]
 pydantic[email]
 google-genai
+python-multipart
